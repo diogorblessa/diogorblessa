@@ -4,10 +4,14 @@ Desenvolvedor de software com 2 anos de experiência construindo serviços backe
 
 ## 💼 Experiência
 
-- 🔗 **Integrações e pipelines**: desenvolvimento e manutenção de fluxos ETL/ELT e integrações entre sistemas para clientes de varejo, shopping centers, cooperativa financeira e alimentos, do levantamento de requisitos à entrega
+- 💻 **Backend e APIs**: serviços backend e integrações via APIs REST com serviços de cloud em AWS e GCP, estruturados em módulos, com tratamento de exceções, logs, validação de dados e conformidade com a LGPD
+- 🛠️ **Sustentação de sistemas**: correção de bugs e de inconsistências de dados entre sistemas integrados em produção, com testes automatizados e versionamento com Git e GitHub
+- 🤖 **Agentes de IA**: chatbots com agentes de IA integrados às APIs do WhatsApp e do Telegram e ao banco de dados, atendendo mais de 1.000 conversas por mês com 65% de resolução automática
+- 🗄️ **Bancos de dados**: modelagem de bancos relacionais e otimização de consultas SQL com CTEs, window functions e particionamento
+- 🔗 **Pipelines de dados**: desenvolvimento e manutenção de fluxos ETL/ELT para clientes de varejo, shopping centers, cooperativa financeira e alimentos, do levantamento de requisitos à entrega
 - 🎯 **Plataformas de marketing e CDPs**: modelagem de tabelas para segmentação de audiências e integração com Salesforce Marketing Cloud, Salesforce Data Cloud, Oracle Responsys, Oracle Unity, Insider e mParticle
 - 📊 **Dados em mídia paga**: dashboards e acompanhamento de KPIs de campanhas em Google Ads, Meta Ads e GA4
-- 🤖 **Freelancer**: automações com n8n, Make e Python, chatbots com IA, web scraping e sites em WordPress
+- ⚡ **Automações**: fluxos com n8n, Make e Python, web scraping e sites em WordPress
 - ⚙️ **Operações**: mapeamento de processos, relatórios e padronização com POPs e Kanban
 
 ## 🚀 Projetos
