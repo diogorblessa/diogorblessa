@@ -1,6 +1,6 @@
 # Olá, eu sou o Diogo 👋
 
-Desenvolvedor de software com 2 anos de experiência construindo serviços backend, integrações via APIs REST e pipelines de dados de grande volume, principalmente em Python, e mantendo sistemas em produção. Trabalha com desenvolvimento assistido por IA e orientado a especificações, com forte foco em TDD, testes automatizados e decisões de design documentadas. Aprendeu C#/.NET a fundo construindo um core bancário do zero. Atuou em projetos para cooperativas de crédito, fintechs, seguradoras e e-commerces em times ágeis.
+Desenvolvedor de software com 2 anos de experiência construindo serviços backend, integrações via APIs REST e pipelines de dados de grande volume, além de manter sistemas em produção. Trabalha com desenvolvimento assistido por IA e orientado a especificações, com forte foco em TDD, testes automatizados e decisões de design documentadas. Está se especializando em C#/.NET e aprendeu a stack a fundo construindo um core bancário do zero. Atuou em projetos para cooperativas de crédito, fintechs, seguradoras e e-commerces em times ágeis.
 
 ## 💼 Experiência
 
