@@ -2,7 +2,7 @@
   <img src="./assets/Banner%201280%C3%973202x.png" alt="Diogo Reis Beltrão Lessa, Desenvolvedor de Software Full Stack" width="100%">
 </p>
 
-Desenvolvedor de software com 2 anos de experiência em backend, APIs REST e sustentação de sistemas em produção. Trabalho com C#/.NET, TDD e decisões de arquitetura documentadas. Já atuei em projetos para cooperativas de crédito, fintechs, seguradoras e e-commerces.
+Desenvolvedor de software com 2 anos de experiência em desenvolvimento de aplicações, construindo sistemas, APIs e integrações do levantamento de requisitos ao deploy. Escrevo código testado desde a primeira linha e registro cada decisão de arquitetura. Já atuei em sistemas em produção para cooperativas de crédito, fintechs, seguradoras e e-commerces.
 
 ## Projeto em destaque
 
